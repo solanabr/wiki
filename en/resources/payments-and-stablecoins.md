@@ -58,6 +58,14 @@ Every serious stablecoin product in Brazil lives or dies by its Pix ramp -- the 
 
 One structural caveat before you architect a cross-border product: as of Resolution 561 (below), regulated eFX providers -- the fintechs that power most retail international payments in Brazil -- are banned from settling those flows in stablecoins or crypto from October 1, 2026. Licensed VASPs may still use stablecoins for international payments under the Resolution 521 framework. In practice, which license your settlement partner holds now determines whether your stablecoin flow is legal, so verify this before integrating any ramp.
 
+### Notus
+
+[https://notus.team](https://notus.team) · [Docs](https://docs.notus.team)
+
+An API for building apps where users hold stablecoins in their own wallets and move money in and out with Pix. One integration covers KYC (CPF, document, liveness), Pix deposits and withdrawals to USDC on Solana, and the user's wallet. The BRL leg is executed by regulated Brazilian partners, Pods for USDC, USDT and BRLA, and Transfero for BRZ, so your app routes orders instead of receiving reais itself. Wallets are self-custodial and Notus never holds the keys, which keeps the custody question out of your product under the Resolution 520 framework below.
+
+Use it if you want a Pix ramp without negotiating with each provider: one quote, one order, one Pix charge, and a webhook when the stablecoin lands. Deposits settle in seconds once the Pix clears ([measured times](https://notus.team/guides/pix-to-usdc)). Ramps are enabled per project, so you talk to the Notus team to get access. Chainless, a Brazilian wallet, runs on it in production.
+
 ---
 
 ## Regulation: The BCB Framework (as of August 2026)

@@ -58,6 +58,14 @@ Todo produto sério de stablecoin no Brasil vive ou morre pelo seu ramp de Pix -
 
 Uma ressalva estrutural antes de arquitetar um produto cross-border: pela Resolução 561 (abaixo), provedores regulados de eFX -- as fintechs que movimentam a maior parte dos pagamentos internacionais de varejo no Brasil -- ficam proibidos de liquidar esses fluxos em stablecoins ou cripto a partir de 1º de outubro de 2026. VASPs licenciadas ainda podem usar stablecoins para pagamentos internacionais sob o arcabouço da Resolução 521. Na prática, a licença que o seu parceiro de liquidação detém agora determina se o seu fluxo de stablecoin é legal, então verifique isso antes de integrar qualquer ramp.
 
+### Notus
+
+[https://notus.team](https://notus.team) · [Docs](https://docs.notus.team)
+
+Uma API para construir apps em que o usuário guarda stablecoins na própria wallet e entra e sai com Pix. Uma integração cobre o KYC (CPF, documento, prova de vida), depósitos e saques Pix para USDC na Solana e a wallet do usuário. A parte em reais é executada por parceiros brasileiros regulados, a Pods para USDC, USDT e BRLA e a Transfero para BRZ, então o seu app roteia ordens em vez de receber reais. As wallets são de autocustódia e a Notus nunca guarda as chaves, o que tira a questão de custódia do seu produto no arcabouço da Resolução 520 (abaixo).
+
+Use se você quer um ramp de Pix sem negociar com cada provedor: uma cotação, uma ordem, uma cobrança Pix e um webhook quando a stablecoin chega. Depósitos liquidam em segundos depois que o Pix é confirmado ([tempos medidos](https://notus.team/pt/guias/pix-para-usdc)). Os ramps são ativados por projeto, então você fala com o time da Notus para ter acesso. A Chainless, uma wallet brasileira, roda sobre ela em produção.
+
 ---
 
 ## Regulação: O Arcabouço do BCB (em agosto de 2026)
